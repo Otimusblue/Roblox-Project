@@ -63,7 +63,7 @@ local TUTORIAL_STEPS = {
 			local ShootArea = workspace.Area01:FindFirstChild("ShootArea", true).Pivot
 			return ShootArea
 		end,
-		Target = 5,
+		Target = 9,
 	},
 	[2] = {
 		Text = "Hatch your first pet!",

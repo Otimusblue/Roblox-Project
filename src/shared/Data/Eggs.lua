@@ -9,19 +9,19 @@ return {
 		["Currency"] = "Wins",
 		["Pets"] = {
 			["Dog"] = {
-				["Chance"] = 35,
+				["Chance"] = 40,
 			},
 
 			["Cat"] = {
-				["Chance"] = 25,
+				["Chance"] = 30,
 			},
 
 			["Pig"] = {
-				["Chance"] = 20,
+				["Chance"] = 15,
 			},
 
 			["Cow"] = {
-				["Chance"] = 15,
+				["Chance"] = 10,
 			},
 
 			["Bunny"] = {
@@ -60,7 +60,7 @@ return {
 	-- Second Area
 	["CoconutEgg"] = {
 		["Name"] = "Coconut Egg",
-		["Price"] = 50,
+		["Price"] = 30,
 		["Currency"] = "Wins",
 		["Pets"] = {
 			["Gecko"] = {

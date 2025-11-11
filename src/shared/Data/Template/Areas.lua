@@ -9,14 +9,14 @@ return table.freeze({
 	["Zone2"] = {
 		Id = "Zone2",
 		Name = "Desert Land",
-		Price = 60,
+		Price = 100,
 		Order = 2,
 	},
 
 	["Zone3"] = {
 		Id = "Zone3",
 		Name = "Snowy Mountain",
-		Price = 330,
+		Price = 300,
 		Order = 3,
 	},
 

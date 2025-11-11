@@ -13,7 +13,7 @@ return table.freeze({
 		Area = "Zone2",
 		FirstWins = 8,
 		SecondWins = 12,
-		TargetPower = 13000,
+		TargetPower = 10000,
 		TargetWins = 16,
 		ThirdWins = 16,
 	},

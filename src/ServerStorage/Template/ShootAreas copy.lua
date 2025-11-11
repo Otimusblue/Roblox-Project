@@ -15,7 +15,7 @@ return table.freeze({
 		SecondWins = 12,
 		TargetPower = 13000,
 		TargetWins = 16,
-		ThirdWins = 16,
+		ThirdWins = 0,
 	},
 	--Zone3
 	[3] = {

@@ -7,12 +7,12 @@ return table.freeze({
 		},
 		[2] = {
 			PowerPerSecond = 2,
-			PowerRequirement = 20,
+			PowerRequirement = 50,
 			VIP = false,
 		},
 		[3] = {
 			PowerPerSecond = 4,
-			PowerRequirement = 50,
+			PowerRequirement = 150,
 			VIP = false,
 		},
 		[4] = {
@@ -29,12 +29,12 @@ return table.freeze({
 		},
 		[2] = {
 			PowerPerSecond = 8,
-			PowerRequirement = 3100,
+			PowerRequirement = 3200,
 			VIP = false,
 		},
 		[3] = {
 			PowerPerSecond = 10,
-			PowerRequirement = 7200,
+			PowerRequirement = 7500,
 			VIP = false,
 		},
 		[4] = {

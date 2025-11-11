@@ -7,12 +7,12 @@ return table.freeze({
 		},
 		[2] = {
 			PowerPerSecond = 2,
-			PowerRequirement = 20,
+			PowerRequirement = 50,
 			VIP = false,
 		},
 		[3] = {
 			PowerPerSecond = 4,
-			PowerRequirement = 50,
+			PowerRequirement = 100,
 			VIP = false,
 		},
 		[4] = {

@@ -13,7 +13,7 @@ return table.freeze({
 		Name = "GoofyAhhPistol",
 		DisplayName = "Goofy Ahh Pistol",
 		Image = "rbxassetid://133833924444004",
-		Price = 300,
+		Price = 250,
 		Power = 1,
 		Multiplier = 1.5,
 		Order = 9,
@@ -22,7 +22,7 @@ return table.freeze({
 		Name = "SigmaSniper",
 		DisplayName = "Sigma Sniper	",
 		Image = "rbxassetid://99292881959377",
-		Price = 600,
+		Price = 500,
 		Power = 1,
 		Multiplier = 2,
 		Order = 10,
@@ -32,7 +32,7 @@ return table.freeze({
 		Name = "OhioShotgun",
 		DisplayName = "Ohio Shotgun",
 		Image = "rbxassetid://118301511484098",
-		Price = 1600,
+		Price = 2000,
 		Power = 1,
 		Multiplier = 3,
 		Order = 11,
@@ -41,7 +41,7 @@ return table.freeze({
 		Name = "SkibidiBlaster",
 		DisplayName = "Skibidi Blaster",
 		Image = "rbxassetid://93062931623491",
-		Price = 2400, --79.4k
+		Price = 7000, --79.4k
 		Power = 1,
 		Multiplier = 4,
 		Order = 12,
@@ -50,7 +50,7 @@ return table.freeze({
 		Name = "SusAmogusRifle",
 		DisplayName = "Sus Amogus Rifle",
 		Image = "rbxassetid://130513532387317",
-		Price = 4200, --1.86m
+		Price = 15000, --1.86m
 		Power = 1,
 		Multiplier = 5,
 		Order = 13,
@@ -60,7 +60,7 @@ return table.freeze({
 		Name = "FanumTaxSMG",
 		DisplayName = "Fanum Tax SMG",
 		Image = "rbxassetid://102978830693523",
-		Price = 7300, --6.02m
+		Price = 50000, --6.02m
 		Power = 1,
 		Multiplier = 6,
 		Order = 14,
@@ -69,7 +69,7 @@ return table.freeze({
 		Name = "ChillGuySniper",
 		DisplayName = "Chill Guy Sniper",
 		Image = "rbxassetid://82284583731873",
-		Price = 8700, --39.4m
+		Price = 100000, --39.4m
 		Power = 1,
 		Multiplier = 7,
 		Order = 15,
@@ -78,7 +78,7 @@ return table.freeze({
 		Name = "RizzShotgun",
 		DisplayName = "Rizz Shotgun",
 		Image = "rbxassetid://86386454787760",
-		Price = 16000, --542m
+		Price = 200000, --542m
 		Power = 1,
 		Multiplier = 8,
 		Order = 16,

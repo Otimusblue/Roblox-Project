@@ -4,7 +4,7 @@ local Pets = {
 
 	["Dog"] = {
 		["Name"] = "Dog",
-		["Power"] = 1,
+		["Power"] = 1.5,
 		["Rarity"] = "Common",
 
 		["Speed"] = 18,
@@ -28,7 +28,7 @@ local Pets = {
 	},
 	["Cow"] = {
 		["Name"] = "Cow",
-		["Power"] = 5,
+		["Power"] = 4,
 		["Rarity"] = "Epic",
 
 		["Speed"] = 18,
@@ -36,7 +36,7 @@ local Pets = {
 	},
 	["Bunny"] = {
 		["Name"] = "Bunny",
-		["Power"] = 7,
+		["Power"] = 5,
 		["Rarity"] = "Legendary",
 
 		["Speed"] = 18,
